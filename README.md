@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **提示：本仓库对应历史模型，已停止更新。** 最新 **Qwen4-35B-A3B** 在海光 K100AI（gfx928）上的原生 HIP 内核与 SGLang 推理优化方案，请直接前往 👉 **[DocPang/k100ai-sglang-qwen4-35b](https://github.com/DocPang/k100ai-sglang-qwen4-35b)** *(Legacy model repo — superseded by [k100ai-sglang-qwen4-35b](https://github.com/DocPang/k100ai-sglang-qwen4-35b))*.
+
 # Qwen3.6-35B-A3B W8A8 on Hygon K100AI
 
 [**中文**](#zh-cn) · [**English**](#english)
