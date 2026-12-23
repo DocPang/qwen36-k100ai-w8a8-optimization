@@ -3,6 +3,9 @@
 
 # Qwen3.6-35B-A3B W8A8 on Hygon K100AI
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE_SCOPE.md)
+
+
 [**中文**](#zh-cn) · [**English**](#english)
 
 > [!IMPORTANT]
@@ -1028,4 +1031,4 @@ results/
 
 ## License
 
-Repository code is released under Apache License 2.0. Upstream model weights and vendor runtime remain under their own licenses and terms.
+Original work copyrighted by DocPang and eligible for relicensing is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE), excluding Anthropic and the parties defined by that license. Third-party code, upstream-derived material, models, firmware and runtimes retain their respective licenses. See [LICENSE_SCOPE.md](LICENSE_SCOPE.md) for scope.
